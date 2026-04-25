@@ -1,0 +1,137 @@
+body{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: rgb(2, 4, 19);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+}
+
+.todo-grid,
+.todo-input-grid{
+  display: grid;
+  grid-template-columns: 165px 150px 100px;
+  column-gap: 15px;
+  row-gap: 15px;
+  align-items: center;
+  font-style: oblique;
+  font-weight: bold;
+}
+
+.todo-input-grid{
+  margin-bottom: 10px;
+  align-items: stretch;
+}
+
+.name-input,
+.due-date-input,
+.name-todo,
+.date-todo{
+  font-size: 15px;
+  padding: 15px 6px;
+  border: 1px solid black; 
+  margin: 5px;
+}
+
+.date-todo{
+  margin: 2px;
+}
+
+.name-input:hover{
+  font-size: 14px;
+  transition: font-size 0.5s;
+}
+
+.add-todo-button{
+  background-color: rgb(67, 67, 104);
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid rgb(64, 83, 139);
+  border-radius: 0 30px 0 0;
+  transition-duration: 0.5s;
+}
+
+.add-todo-button:active{
+  opacity: 0.7;
+}
+
+.add-todo-button:hover,
+.delete-todo-button:hover{
+  border: 1px solid black;
+  border-radius: 0;
+  box-shadow: 4px 4px 17px rgba(114, 114, 169, 1);
+  transition: box-shadow 0.3s, border-radius 0.5s;
+}
+.delete-todo-button:hover{
+  box-shadow: 4px 4px 17px rgb(205, 86, 86);
+  border: 1px solid rgb(182, 53, 53);
+}
+.add-todo-button:hover{
+  border: 1px solid rgb(102, 126, 198);
+}
+
+
+.delete-todo-button{
+  background-color: rgb(201, 40, 40);
+  color: white;
+  border: none;
+  font-size: 15px;
+  padding: 10px;
+  cursor: pointer;
+  border: 1px solid rgb(182, 53, 53);
+  border-radius: 0 30px 0 0;
+  transition-duration: 0.5s;
+}
+
+.header{
+  display: grid;
+  grid-template-rows: 1fr;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(56, 56, 88);
+  height: 80px;
+  width: 50%;
+  border: 1px solid rgb(118, 134, 184);
+  color: white;
+  font-weight: bold;
+  box-shadow: px 7px 20px rgb(99, 99, 147);
+}
+
+.name-todo,
+.date-todo{
+  background-color: rgb(182, 183, 255);
+  border: 1px solid gray;
+  
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+  padding: 90px;
+  border: 1px solid rgb(23, 31, 49);
+  padding-bottom: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
