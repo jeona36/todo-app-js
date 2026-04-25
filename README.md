@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 * Todo App with (Vanilla JavaScript)
 
 A simple todo list app built with HTML, CSS, and JavaScript.
@@ -17,3 +18,6 @@ A simple todo list app built with HTML, CSS, and JavaScript.
 
 ** Notes
 This project is for practice (loops , DOM manipulation and localStorage usage).
+=======
+# todo-app-js
+>>>>>>> 2ba7a2057b14d076444d1b7f8175d7f3799a60ff
